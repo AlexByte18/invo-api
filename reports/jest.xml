@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="1" failures="1" errors="0" time="1.044">
+  <testsuite name="Testing App.ts" errors="0" failures="1" skipped="0" timestamp="2025-09-02T06:40:59" time="1" tests="1">
+    <testcase classname="Testing App.ts should work" name="Testing App.ts should work" time="0.017">
+      <failure>Error: Cannot find module &apos;./src/presentation/server&apos; from &apos;src/app.js&apos;
+
+Require stack:
+  src/app.js
+  tests/app.test.ts
+
+    at Resolver._throwModNotFoundError (/Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/node_modules/jest-resolve/build/index.js:863:11)
+    at Resolver.resolveModule (/Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/node_modules/jest-resolve/build/index.js:810:10)
+    at Resolver._getVirtualMockPath (/Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/node_modules/jest-resolve/build/index.js:1004:84)
+    at Resolver._getAbsolutePath (/Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/node_modules/jest-resolve/build/index.js:984:98)
+    at Resolver.getModuleID (/Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/node_modules/jest-resolve/build/index.js:949:31)
+    at Runtime._shouldMockCjs (/Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/node_modules/jest-runtime/build/index.js:1484:37)
+    at Runtime.requireModuleOrMock (/Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/node_modules/jest-runtime/build/index.js:959:16)
+    at Object.&lt;anonymous&gt; (/Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/src/app.ts:1:1)
+    at Runtime._execModule (/Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/node_modules/jest-runtime/build/index.js:1266:24)
+    at Runtime._loadModule (/Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/node_modules/jest-runtime/build/index.js:942:12)
+    at Runtime.requireModule (/Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/node_modules/jest-runtime/build/index.js:830:12)
+    at Runtime.requireModuleOrMock (/Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/node_modules/jest-runtime/build/index.js:962:21)
+    at /Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/tests/app.test.ts:7:5
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Object.&lt;anonymous&gt; (/Users/alexgadielcortesgarcia/git/node/07-webserver-HTTP/tests/app.test.ts:7:5)</failure>
+    </testcase>
+  </testsuite>
+</testsuites>
